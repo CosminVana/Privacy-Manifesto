@@ -4,6 +4,8 @@ A public statement of what an honest company does with people's data, and a prac
 
 **Our goal:** by the end of 2027, the companies that sell privacy are the ones that win the market.
 
+**Do you want this too? [Sign the manifesto](https://github.com/CosminVana/Privacy-Manifesto/issues/1).** It takes one click and a GitHub account.
+
 | Document | What it is | Who it is for |
 |---|---|---|
 | [The Privacy Manifesto](MANIFESTO.md) | Ten commitments, and how to adopt them | Everyone |

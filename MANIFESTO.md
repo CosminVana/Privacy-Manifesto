@@ -84,7 +84,7 @@ People already say they want this. In [Cisco's 2024 survey](https://www.cisco.co
 - **If you design or build products:** bring the ten commitments to your next design review. For every field you collect, ask what stops working without it.
 - **If you buy software for a company, a school or a public body:** ask suppliers for their published answers, and let those answers count in your decision.
 - **If you use these services:** ask companies where they stand, choose the ones that answer, and tell the others why you left.
-- **Whoever you are:** share this manifesto. The more people know it, the harder it is to ignore.
+- **Whoever you are:** [sign this manifesto](https://github.com/CosminVana/Privacy-Manifesto/issues/1) and share it. The more people stand behind it, the harder it is to ignore.
 
 ---
 
